@@ -16,7 +16,7 @@ public class LocatorsDemo {
 	public static boolean isNotEmpty(String value) {
 		return value != null && !value.trim().isEmpty();
 	}
-	// new code
+	// new code test
 	public static void main(String[] args) {
 		WebDriver driver = new ChromeDriver();
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
